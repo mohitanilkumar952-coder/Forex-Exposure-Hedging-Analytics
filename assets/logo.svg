@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" width="200" height="240">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#99D9EA"/>
+      <stop offset="100%" style="stop-color:#87CEEB"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1A47B8"/>
+      <stop offset="100%" style="stop-color:#2E5BFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="240" fill="url(#bg)" rx="16"/>
+  <!-- Circular emblem border -->
+  <circle cx="100" cy="95" r="58" fill="none" stroke="url(#blue)" stroke-width="4"/>
+  <circle cx="100" cy="95" r="52" fill="none" stroke="url(#blue)" stroke-width="1.5" stroke-dasharray="4 3" opacity="0.6"/>
+  <!-- Decorative petals -->
+  <g stroke="url(#blue)" stroke-width="1.5" fill="none" opacity="0.7">
+    <path d="M100,37 Q108,50 100,58 Q92,50 100,37"/>
+    <path d="M100,132 Q108,119 100,111 Q92,119 100,132"/>
+    <path d="M42,95 Q55,87 58,95 Q55,103 42,95"/>
+    <path d="M158,95 Q145,87 142,95 Q145,103 158,95"/>
+    <path d="M55,55 Q65,65 58,72 Q48,62 55,55"/>
+    <path d="M145,55 Q135,65 142,72 Q152,62 145,55"/>
+    <path d="M55,135 Q65,125 58,118 Q48,128 55,135"/>
+    <path d="M145,135 Q135,125 142,118 Q152,128 145,135"/>
+  </g>
+  <!-- Isometric wireframe cube -->
+  <g stroke="url(#blue)" stroke-width="2" fill="none">
+    <path d="M85,88 L100,78 L115,88 L115,103 L100,113 L85,103 Z"/>
+    <path d="M100,78 L100,93"/>
+    <path d="M85,88 L100,98 L115,88"/>
+    <path d="M100,98 L100,113"/>
+    <path d="M85,103 L100,93"/>
+    <path d="M115,103 L100,93"/>
+  </g>
+  <!-- Pixel fragments -->
+  <g fill="url(#blue)">
+    <polygon points="118,82 122,78 126,82 122,86"/>
+    <polygon points="125,75 129,71 133,75 129,79"/>
+    <polygon points="132,68 136,64 140,68 136,72"/>
+    <polygon points="120,74 124,70 128,74 124,78"/>
+    <polygon points="128,62 132,58 136,62 132,66"/>
+  </g>
+  <!-- CAP AI text -->
+  <text x="100" y="185" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-weight="bold" font-style="italic" fill="url(#blue)">CAP AI</text>
+</svg>
